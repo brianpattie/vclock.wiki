@@ -21,4 +21,4 @@ Messages passed between threads contain only the event ID of the send event and 
 
 3 test CSV files are included in the input folder.  The output of each test can be found in the _test_results_ folder.  The _happens-before_ relationships of each test are listed in the format:
 
-<first event id> -> <second event id>
+\<first event id\> -> \<second event id\>
