@@ -8,9 +8,13 @@ The nodes of the system are represented by threads which communicate with each o
 Event lists are generated from CSV files, which follow the format below:
 
 n,X     First line of input file, where X is the number of nodes to be simulated.
+
 #,X     Start of each node's event list, where X is the node's ID, beginning with 0.
+
 i,X     Independent Event, where int X is the event ID.
+
 s,X,Y   Send Event, where X is the event ID, and Y is the node ID of the receiver.
+
 r,X,Y   Receive Event, where X is the event ID, and Y is the event ID it must receive before continuing.
 
 Each node maintains a vector clock which is implemented as a list of integers with 1 element for each node of the system.  The Vector Clock class implements two methods.
